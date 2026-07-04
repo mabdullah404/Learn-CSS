@@ -1,0 +1,19 @@
+.blog{
+    background-color: rgb(204, 226, 5);
+    margin: 50px;
+    width: 400px;
+    box-shadow:-50px 25px 50px black;
+
+}
+
+#header{
+    background-color: aqua;
+    height: 1200px;
+    background-image: url('nature.jpg');
+    background-repeat: no-repeat;
+    background-position: left center;
+}
+
+#header h1 {
+    text-align: center;
+}

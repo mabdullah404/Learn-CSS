@@ -1,0 +1,43 @@
+#body{
+    background-color: rgb(255, 255, 255);
+}
+#header{
+    color:rgb(15, 243, 167) ;
+}
+
+.para-1{
+    border-style: dotted;
+    color: rgb(0, 248, 165);
+}
+.para-2{
+    border-style: dashed;
+    background-color: rgb(252, 212, 212);
+}
+.para-3{
+    border-style: solid;
+}
+.para-4{
+    border-style: double;
+}
+.para-5{
+    border-style: groove;
+}
+
+#header-1{
+    color: aqua;
+    background-color: blueviolet;
+
+
+}
+#image-m{
+    width: 200px;
+    height: 300px;
+    
+    
+
+}
+#header-2{
+    color: aqua;
+    background-color: blueviolet;
+
+}
